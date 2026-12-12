@@ -92,6 +92,52 @@ Omarchy, and keep old laptops useful.
       Two static pages, in English and Portuguese. No JavaScript.
     </td>
   </tr>
+  <tr>
+    <td>
+      <a href="https://github.com/floatingskies/schematica">
+        <strong>Schematica</strong>
+      </a>
+      <br/>
+      Study tool for students and teachers in the exact sciences.
+    </td>
+    <td>
+      <a href="https://github.com/floatingskies/trigono">
+        <strong>Trigono</strong>
+      </a>
+      <br/>
+      Trigonometry tool with exam management for academic use.
+    </td>
+    <td>
+      <a href="https://github.com/floatingskies/quiet">
+        <strong>Quiet</strong>
+      </a>
+      <br/>
+      Android app that blocks unwanted calls, spam and scams. Whitelist only.
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <a href="https://github.com/floatingskies/prowl">
+        <strong>Prowl</strong>
+      </a>
+      <br/>
+      Local code index that gives AI agents small, cited answers.
+    </td>
+    <td>
+      <a href="https://github.com/floatingskies/Float-Sandbox">
+        <strong>Float Sandbox</strong>
+      </a>
+      <br/>
+      A browser game in the spirit of Garry's Mod.
+    </td>
+    <td>
+      <a href="https://github.com/floatingskies/floatfin">
+        <strong>Floatfin</strong>
+      </a>
+      <br/>
+      A Fedora Atomic system with Budgie and MacBook editions.
+    </td>
+  </tr>
 </table>
 
 ---
