@@ -117,11 +117,11 @@ Omarchy, and keep old laptops useful.
   </tr>
   <tr>
     <td>
-      <a href="https://github.com/floatingskies/prowl">
-        <strong>Prowl</strong>
+      <a href="https://github.com/floatingskies/surfn">
+        <strong>Surf'n</strong>
       </a>
       <br/>
-      Local code index that gives AI agents small, cited answers.
+      A surfing game for Brazilian folks, starring lots of Buizels.
     </td>
     <td>
       <a href="https://github.com/floatingskies/Float-Sandbox">
@@ -136,6 +136,22 @@ Omarchy, and keep old laptops useful.
       </a>
       <br/>
       A Fedora Atomic system with Budgie and MacBook editions.
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <a href="https://github.com/floatingskies/oceanidatic">
+        <strong>Oceanidatic</strong>
+      </a>
+      <br/>
+      A skyblock-like game, predecessor of Surf'n.
+    </td>
+    <td>
+      <a href="https://github.com/floatingskies/untitledfnaffangame">
+        <strong>Untitled FNAF Fan Game</strong>
+      </a>
+      <br/>
+      A browser fan game, themed around Five Nights at Freddy's.
     </td>
   </tr>
 </table>
