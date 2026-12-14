@@ -71,41 +71,11 @@ Omarchy, and keep old laptops useful.
   </tr>
   <tr>
     <td>
-      <a href="https://github.com/floatingskies/swayhome-nix">
-        <strong>swayhome-nix</strong>
+      <a href="https://github.com/floatingskies/mangoamp">
+        <strong>Mangoamp</strong>
       </a>
       <br/>
-      NixOS + Sway + Home Manager setup for my own machine.
-    </td>
-    <td>
-      <a href="https://github.com/floatingskies/kde-nix">
-        <strong>kde-nix</strong>
-      </a>
-      <br/>
-      My personal NixOS configuration.
-    </td>
-    <td>
-      <a href="https://github.com/floatingskies/portfolio">
-        <strong>Portfolio</strong>
-      </a>
-      <br/>
-      Two static pages, in English and Portuguese. No JavaScript.
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <a href="https://github.com/floatingskies/schematica">
-        <strong>Schematica</strong>
-      </a>
-      <br/>
-      Study tool for students and teachers in the exact sciences.
-    </td>
-    <td>
-      <a href="https://github.com/floatingskies/trigono">
-        <strong>Trigono</strong>
-      </a>
-      <br/>
-      Trigonometry tool with exam management for academic use.
+      A tiny, always-on radio player for the terminal, in Go.
     </td>
     <td>
       <a href="https://github.com/floatingskies/quiet">
@@ -114,8 +84,22 @@ Omarchy, and keep old laptops useful.
       <br/>
       Android app that blocks unwanted calls, spam and scams. Whitelist only.
     </td>
+    <td>
+      <a href="https://github.com/floatingskies/schematica">
+        <strong>Schematica</strong>
+      </a>
+      <br/>
+      Study tool for students and teachers in the exact sciences.
+    </td>
   </tr>
   <tr>
+    <td>
+      <a href="https://github.com/floatingskies/trigono">
+        <strong>Trigono</strong>
+      </a>
+      <br/>
+      Trigonometry tool with exam management for academic use.
+    </td>
     <td>
       <a href="https://github.com/floatingskies/surfn">
         <strong>Surf'n</strong>
@@ -129,13 +113,6 @@ Omarchy, and keep old laptops useful.
       </a>
       <br/>
       A browser game in the spirit of Garry's Mod.
-    </td>
-    <td>
-      <a href="https://github.com/floatingskies/floatfin">
-        <strong>Floatfin</strong>
-      </a>
-      <br/>
-      A Fedora Atomic system with Budgie and MacBook editions.
     </td>
   </tr>
   <tr>
