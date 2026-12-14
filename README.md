@@ -35,9 +35,8 @@ for the things I do on my own machine every day.
 [Quatre](https://github.com/floatingskies/omarchy-quatre-theme) and a handful of
 others, most of them Tokyo Night at heart.
 
-**Desktop work** — [omadeb-dotfiles](https://github.com/floatingskies/omadeb-dotfiles)
-and [arcana-linux](https://github.com/floatingskies/arcana-linux) keep a Debian
-GNOME desktop close to what I want, without `sudo`.
+**[omadeb-dotfiles](https://github.com/floatingskies/omadeb-dotfiles)** — a
+Debian GNOME desktop set up the way I want, without `sudo`.
 
 ## Languages
 
