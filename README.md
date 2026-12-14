@@ -168,7 +168,6 @@ Omarchy, and keep old laptops useful.
 <div align="center">
 
 [![GitHub](https://img.shields.io/badge/GitHub-1A1B26?style=for-the-badge&logo=github&logoColor=C0CAF5)](https://github.com/floatingskies)
-[![Portfolio](https://img.shields.io/badge/Portfolio-1A1B26?style=for-the-badge&logo=firefox&logoColor=82AAFF)](https://floatingskies.github.io/portfolio/)
 [![Blog](https://img.shields.io/badge/Blog-1A1B26?style=for-the-badge&logo=rss&logoColor=9ECE6A)](https://floatingskies.github.io/float-on-trails/)
 
 ![Profile Views](https://komarev.com/ghpvc/?username=floatingskies&color=82aaff&style=for-the-badge)
