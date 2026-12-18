@@ -57,10 +57,10 @@ Aplicativo Android (Kotlin) focado em privacidade que bloqueia chamadas de núme
 
 ### Ferramentas de Terminal, Temas & Dotfiles
 
-- **Utilitários TUI para Arch & Hyprland (Go):**
+- **Utilitários TUI para Linux (Go):**
   [`keybinds`](https://github.com/floatingskies/keybinds) ·
-  [`packages`](https://github.com/floatingskies/packages) ·
-  [`services`](https://github.com/floatingskies/services) ·
+  [`yogurt`](https://github.com/floatingskies/yogurt) ·
+  [`handyman`](https://github.com/floatingskies/handyman) ·
   [`snapshots`](https://github.com/floatingskies/snapshots)
 - **Temas Omarchy:**
   [`Tokyo Night++`](https://github.com/floatingskies/omarchy-tokyo-night-plus-plus) e [`Quatre`](https://github.com/floatingskies/omarchy-quatre-theme) (entre outros baseados na paleta *Tokyo Night*).
