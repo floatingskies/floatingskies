@@ -25,7 +25,7 @@ Desenvolvo software enxuto, ferramentas de terminal e interfaces pensadas para l
 
 ### Sobre
 
-Sou **Ariel "Azzy" Closs Novais**, designer e engenheiro. Atuo principalmente na criação de **ferramentas de terminal em Go**, **frameworks de sites estáticos** (Python, Rust, Lua e Go) e **temas e configurações para ambientes desktop Linux**.
+Sou **Ariel "Ari" Closs Novais**, designer e engenheiro. Atuo principalmente na criação de **ferramentas de terminal em Go**, **frameworks de sites estáticos** (Python, Rust, Lua e Go) e **temas e configurações para ambientes desktop Linux**.
 
 Este perfil reúne os projetos em desenvolvimento ativo, as ferramentas que utilizo no dia a dia e alguns trabalhos anteriores que ainda considero relevantes manter públicos.
 
@@ -41,7 +41,7 @@ Quatro frameworks de sites estáticos que compartilham as mesmas convenções, e
 - **[Lua on Moonstone](https://floatingskies.github.io/lua-on-moonstone/)** · [código](https://github.com/floatingskies/lua-on-moonstone)
 - **[Go on Cherrygum](https://floatingskies.github.io/go-on-cherrygum/)** · [código](https://github.com/floatingskies/go-on-cherrygum)
 
-#### [Azzy's Blog](https://floatingskies.github.io/float-on-trails/)
+#### [Ari's Blog](https://floatingskies.github.io/float-on-trails/)
 Publicação técnica sobre Linux, drivers, lançamentos, manutenção de sistemas antigos e os projetos que desenvolvo. Disponível em **português, inglês e espanhol**, sem rastreadores e construído com *Python on Trails*.
 
 #### [Float Suite](https://github.com/floatingskies/float-suite)
