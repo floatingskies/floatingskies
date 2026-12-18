@@ -1,196 +1,104 @@
 <div align="center">
 
-<!-- BARRA DE MENUS SUPERIOR (MAC OS X AQUA) -->
-<p>
-  <code>🧭</code> <b>Estaleiro do Azzy</b> &nbsp;•&nbsp;
-  <code>Arquivo</code> &nbsp;•&nbsp;
-  <code>Navegar</code> &nbsp;•&nbsp;
-  <code>Cartas Náuticas</code> &nbsp;•&nbsp;
-  <code>Ajuda</code> &nbsp;&nbsp;|&nbsp;&nbsp;
-  <i>⛵ "Por mares nunca dantes navegados"</i>
-</p>
+# Ariel "Ari" Closs Novais
 
-<!-- JANELA PRINCIPAL AQUA (CABEÇALHO) -->
-<table>
-  <tr>
-    <td align="left" width="760">
-      <code>🔴 🟡 🟢</code> &nbsp;&nbsp; <b>⛵ Estaleiro &amp; Oficina · Ariel "Azzy" Closs Novais</b>
-      <hr/>
-      <div align="center">
-        <br/>
-        <img src="https://img.shields.io/badge/Mac_OS_X-Aqua_Edition-1e78e8?style=for-the-badge&logo=apple&logoColor=white" alt="Mac OS X Aqua" />
-        <img src="https://img.shields.io/badge/Porto_Seguro-Brasil-009c3b?style=for-the-badge" alt="Brasil" />
-        <img src="https://img.shields.io/badge/Hardware_Legado-100%25_Ativo-328ef2?style=for-the-badge" alt="Hardware Legado" />
-        <h1>⚓ Ariel "Azzy" Closs Novais</h1>
-        <p>
-          <b>Designer e engenheiro no Brasil.</b><br/>
-          <i>Faço softwares pequenos para máquinas que o mercado esqueceu, e mantenho notebooks antigos vivos, úteis e divertidos.</i>
-        </p>
-        <p>
-          <a href="https://floatingskies.github.io/float-on-trails/">
-            <img src="https://img.shields.io/badge/📖_Diário_de_Bordo-Azzy's_Blog-1873dc?style=for-the-badge" alt="Azzy's Blog" />
-          </a>
-          <a href="https://github.com/floatingskies">
-            <img src="https://img.shields.io/badge/🐙_Convés_GitHub-@floatingskies-2b78dc?style=for-the-badge" alt="GitHub" />
-          </a>
-        </p>
-      </div>
-    </td>
-  </tr>
-</table>
+**Designer & Engenheiro de Software · Brasil**
+
+Desenvolvo software enxuto, ferramentas de terminal e interfaces pensadas para longevidade, baixo consumo e hardware legado.
+
+[Blog](https://floatingskies.github.io/float-on-trails/) &nbsp;·&nbsp; [GitHub](https://github.com/floatingskies) &nbsp;·&nbsp; [Repositórios](https://github.com/floatingskies?tab=repositories)
 
 </div>
 
 ---
 
-### 🎯 A missão
+### Princípios
 
-> ## **Deixar a web melhor e fazer os computadores serem divertidos novamente.**
+> *A boa engenharia não exige complexidade excessiva. O software deve servir a quem o utiliza, respeitar o hardware disponível e permanecer legível ao longo do tempo.*
 
-Não é força de expressão. É o critério que uso para decidir o que construo e o que deixo de fora:
-
-- **Web leve de verdade.** Sites sem rastreadores, sem anúncios, sem pop-up de cookie e, quando dá, sem conta e sem nuvem. Um site deve abrir rápido em qualquer lugar e respeitar quem está lendo.
-- **Computadores antigos merecem respeito.** Um notebook de dez anos ainda pode ser a ferramenta de trabalho de alguém. Escrevo pensando em pouca memória, sem runtime gordo e sem atualização que aposenta a máquina.
-- **Software que uma pessoa lê inteiro.** Projetos pequenos, com poucas dependências e decisões que cabem na cabeça. Se você precisa de uma equipe só para entender o código, complicamos demais.
-- **Computador é para ser divertido.** Tem tema do Mac OS X Aqua, tem jogo de pegar onda, tem rádio no terminal. Ferramenta séria também pode dar prazer de usar.
+- **Web leve e respeitosa.** Sites sem rastreadores, sem anúncios, sem banners invasivos e, sempre que possível, sem necessidade de contas ou dependência de nuvem. Velocidade e acessibilidade vêm em primeiro lugar.
+- **Longevidade de hardware.** Um computador de dez anos ainda é uma ferramenta capaz. Projeto e escrevo código considerando pouca memória, ausência de runtimes pesados e ciclos de atualização que não forçam obsolescência.
+- **Complexidade sob controle.** Projetos pequenos, poucas dependências e arquitetura que uma única pessoa consegue ler, auditar e manter de ponta a ponta.
+- **Utilidade com cuidado estético.** Ferramentas técnicas não precisam ser áridas. Interfaces bem desenhadas, acessíveis e agradáveis de usar fazem parte da qualidade do produto.
 
 ---
 
-### 🧭 Carta de apresentação
+### Sobre
 
-> *"Navegar é preciso; deixar o código leve o suficiente para uma única pessoa ler de ponta a ponta também."*
+Sou **Ariel "Azzy" Closs Novais**, designer e engenheiro. Atuo principalmente na criação de **ferramentas de terminal em Go**, **frameworks de sites estáticos** (Python, Rust, Lua e Go) e **temas e configurações para ambientes desktop Linux**.
 
-Sou **Ariel "Azzy" Closs Novais**, designer e engenheiro. Escrevo **ferramentas de terminal em Go**, **frameworks de sites estáticos em Python, Rust, Lua e Go** e **temas para desktop**. Gosto de interface bonita, acessível, responsiva e de programas enxutos, que rodam com folga em hardware legado.
-
-Aqui no estaleiro você encontra o que estou construindo agora, as ferramentas que uso no dia a dia e algumas embarcações antigas que ainda guardo com carinho.
+Este perfil reúne os projetos em desenvolvimento ativo, as ferramentas que utilizo no dia a dia e alguns trabalhos anteriores que ainda considero relevantes manter públicos.
 
 ---
 
-### ⛵ Em Construção: Expedições Atuais
+### Projetos em Destaque
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <code>🔴 🟡 🟢</code> <b>⚡ Família Trails &amp; Rush</b><br/>
-      <sub><code>Python</code> • <code>Rust</code> • <code>Lua</code> • <code>Go</code></sub>
-      <p>
-        Quatro frameworks de sites estáticos com as mesmas convenções, o mesmo layout de pastas e os mesmos comandos. Cada um roda na própria linguagem, e a documentação de cada um é feita com ele mesmo:
-      </p>
-      <p>
-        • <a href="https://floatingskies.github.io/python-on-trails/"><b>Python on Trails</b></a> (<a href="https://github.com/floatingskies/python-on-trails">código</a>)<br/>
-        • <a href="https://floatingskies.github.io/rust-on-rush/"><b>Rust on Rush</b></a> (<a href="https://github.com/floatingskies/rust-on-rush">código</a>)<br/>
-        • <a href="https://floatingskies.github.io/lua-on-moonstone/"><b>Lua on Moonstone</b></a> (<a href="https://github.com/floatingskies/lua-on-moonstone">código</a>)<br/>
-        • <a href="https://floatingskies.github.io/go-on-cherrygum/"><b>Go on Cherrygum</b></a> (<a href="https://github.com/floatingskies/go-on-cherrygum">código</a>)
-      </p>
-      <a href="https://github.com/floatingskies/trails-and-rush"><b>Zarpar ao repositório da família →</b></a>
-    </td>
-    <td width="50%" valign="top">
-      <code>🔴 🟡 🟢</code> <b>📖 Azzy's Blog</b><br/>
-      <sub><code>Blog</code> • <code>3 Idiomas</code> • <code>Feito com Python on Trails</code></sub>
-      <p>
-        Meu diário de bordo sobre Linux, drivers, lançamentos, sistemas antigos e os apps que desenvolvo. Escrito em <b>português, inglês e espanhol</b>, sem rastreadores e publicado pelo <b>Python on Trails</b>.
-      </p>
-      <a href="https://floatingskies.github.io/float-on-trails/"><b>Ler o diário de bordo →</b></a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <code>🔴 🟡 🟢</code> <b>📻 Mangoamp</b><br/>
-      <sub><code>Go</code> • <code>Bubble Tea</code> • <code>Terminal TUI</code></sub>
-      <p>
-        Um pequeno tocador de rádio sempre ativo para o terminal, escrito em <b>Go</b> com <b>Bubble Tea</b>. Companhia fiel no convés enquanto o código compila.
-      </p>
-      <a href="https://github.com/floatingskies/mangoamp"><b>Zarpar ao repositório →</b></a>
-    </td>
-    <td width="50%" valign="top">
-      <code>🔴 🟡 🟢</code> <b>🔕 Quiet</b><br/>
-      <sub><code>Android</code> • <code>Kotlin</code> • <code>Privacidade</code></sub>
-      <p>
-        Aplicativo Android que bloqueia chamadas de números desconhecidos. Funciona apenas por <b>lista branca</b>, sem anúncios e sem rastreamento.
-      </p>
-      <a href="https://github.com/floatingskies/quiet"><b>Zarpar ao repositório →</b></a>
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" valign="top">
-      <code>🔴 🟡 🟢</code> <b>🧰 Float Suite</b> · <sub><code>Ferramentas Web</code> • <code>Zero Contas</code> • <code>Zero Nuvem</code></sub>
-      <p>
-        Suíte de ferramentas web para trabalho criativo e acadêmico, <b>sem cadastro, sem contas e sem nuvem</b>. Tudo roda localmente no seu navegador, como em um porto seguro.
-      </p>
-      <a href="https://github.com/floatingskies/float-suite"><b>Zarpar ao repositório →</b></a>
-    </td>
-  </tr>
-</table>
+#### [Família Trails & Rush](https://github.com/floatingskies/trails-and-rush)
+Quatro frameworks de sites estáticos que compartilham as mesmas convenções, estrutura de diretórios e interface de comandos. Cada implementação é escrita na própria linguagem, e sua documentação é gerada por ela mesma.
+
+- **[Python on Trails](https://floatingskies.github.io/python-on-trails/)** · [código](https://github.com/floatingskies/python-on-trails)
+- **[Rust on Rush](https://floatingskies.github.io/rust-on-rush/)** · [código](https://github.com/floatingskies/rust-on-rush)
+- **[Lua on Moonstone](https://floatingskies.github.io/lua-on-moonstone/)** · [código](https://github.com/floatingskies/lua-on-moonstone)
+- **[Go on Cherrygum](https://floatingskies.github.io/go-on-cherrygum/)** · [código](https://github.com/floatingskies/go-on-cherrygum)
+
+#### [Azzy's Blog](https://floatingskies.github.io/float-on-trails/)
+Publicação técnica sobre Linux, drivers, lançamentos, manutenção de sistemas antigos e os projetos que desenvolvo. Disponível em **português, inglês e espanhol**, sem rastreadores e construído com *Python on Trails*.
+
+#### [Float Suite](https://github.com/floatingskies/float-suite)
+Conjunto de ferramentas web voltadas a trabalho criativo e acadêmico. Funciona integralmente no navegador, **sem cadastro, sem contas e sem nuvem**.
+
+#### [Mangoamp](https://github.com/floatingskies/mangoamp)
+Reprodutor de rádio leve e persistente para o terminal, desenvolvido em **Go** com **Bubble Tea**.
+
+#### [Quiet](https://github.com/floatingskies/quiet)
+Aplicativo Android (Kotlin) focado em privacidade que bloqueia chamadas de números desconhecidos. Opera exclusivamente por **lista branca**, sem anúncios ou telemetria.
 
 ---
 
-### 🖥️ Ferramentas de Convés: Terminal, Temas & Dotfiles
+### Ferramentas de Terminal, Temas & Dotfiles
 
-- **⌨️ Ferramentas de terminal para Arch e Hyprland** · Quatro pequenas TUIs em **Go** para as tarefas que faço todos os dias na minha máquina:
-  [`keybinds`](https://github.com/floatingskies/keybinds) •
-  [`packages`](https://github.com/floatingskies/packages) •
-  [`services`](https://github.com/floatingskies/services) •
+- **Utilitários TUI para Arch & Hyprland (Go):**
+  [`keybinds`](https://github.com/floatingskies/keybinds) ·
+  [`packages`](https://github.com/floatingskies/packages) ·
+  [`services`](https://github.com/floatingskies/services) ·
   [`snapshots`](https://github.com/floatingskies/snapshots)
-- **🎨 Temas Omarchy** · [`Tokyo Night++`](https://github.com/floatingskies/omarchy-tokyo-night-plus-plus), [`Quatre`](https://github.com/floatingskies/omarchy-quatre-theme) e outros, a maioria com alma **Tokyo Night**.
-- **🐚 [`omadeb-dotfiles`](https://github.com/floatingskies/omadeb-dotfiles)** · Um desktop **Debian GNOME** configurado do meu jeito, funcionando sem precisar de `sudo`.
+- **Temas Omarchy:**
+  [`Tokyo Night++`](https://github.com/floatingskies/omarchy-tokyo-night-plus-plus) e [`Quatre`](https://github.com/floatingskies/omarchy-quatre-theme) (entre outros baseados na paleta *Tokyo Night*).
+- **Ambiente de trabalho:**
+  [`omadeb-dotfiles`](https://github.com/floatingskies/omadeb-dotfiles) — configuração pessoal de desktop **Debian GNOME** estruturada para rodar sem necessidade de `sudo`.
 
 ---
 
-### 🧭 Instrumentos de Navegação & Linguagens
+### Linguagens & Tecnologias
 
-<p>
-  <img src="https://img.shields.io/badge/Rust-d97706?style=flat-square&logo=rust&logoColor=white" alt="Rust" />
-  <img src="https://img.shields.io/badge/Go-0284c7?style=flat-square&logo=go&logoColor=white" alt="Go" />
-  <img src="https://img.shields.io/badge/Python-2563eb?style=flat-square&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Lua-1e40af?style=flat-square&logo=lua&logoColor=white" alt="Lua" />
-  <img src="https://img.shields.io/badge/Kotlin-7c3aed?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin" />
-  <img src="https://img.shields.io/badge/JavaScript-eab308?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/HTML-e11d48?style=flat-square&logo=html5&logoColor=white" alt="HTML" />
-  <img src="https://img.shields.io/badge/CSS-1d4ed8?style=flat-square&logo=css3&logoColor=white" alt="CSS" />
-  <img src="https://img.shields.io/badge/Bash_%26_Nix-o_bastante_para_manter_o_navio_firme-334155?style=flat-square&logo=gnubash&logoColor=white" alt="Bash e Nix" />
-</p>
+![Rust](https://img.shields.io/badge/Rust-1f2937?style=flat-square&logo=rust&logoColor=white)
+![Go](https://img.shields.io/badge/Go-1f2937?style=flat-square&logo=go&logoColor=white)
+![Python](https://img.shields.io/badge/Python-1f2937?style=flat-square&logo=python&logoColor=white)
+![Lua](https://img.shields.io/badge/Lua-1f2937?style=flat-square&logo=lua&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-1f2937?style=flat-square&logo=kotlin&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-1f2937?style=flat-square&logo=javascript&logoColor=white)
+![HTML](https://img.shields.io/badge/HTML-1f2937?style=flat-square&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-1f2937?style=flat-square&logo=css3&logoColor=white)
+![Bash & Nix](https://img.shields.io/badge/Bash_%26_Nix-1f2937?style=flat-square&logo=gnubash&logoColor=white)
 
 ---
 
-### 🗺️ Baú do Navio: Projetos Antigos
+### Arquivo & Projetos Anteriores
 
-Ferramentas de estudo da época acadêmica e jogos que fiz e ainda gosto muito:
+Ferramentas acadêmicas e experimentos de desenvolvimento de jogos mantidos para consulta e histórico:
 
-| Embarcação | Tipo | Descrição |
-| :--- | :---: | :--- |
-| **[📐 Schematica](https://github.com/floatingskies/schematica)** | `Estudo` | Ferramenta de apoio aos estudos nascida do meu trabalho acadêmico. |
-| **[🧭 Trigono](https://github.com/floatingskies/trigono)** | `Estudo` | Utilitário acadêmico voltado à trigonometria. |
-| **[🏄 Surf'n](https://github.com/floatingskies/surfn)** | `Jogo` | Jogo de pegar ondas feito por pura diversão, e que continuo curtindo. |
-| **[🏝️ Float Sandbox](https://github.com/floatingskies/Float-Sandbox)** | `Jogo` | Caixa de areia interativa criada em travessias anteriores. |
-| **[🌊 Oceanidatic](https://github.com/floatingskies/oceanidatic)** | `Jogo` | Aventura marítima lúdica do meu acervo pessoal. |
+| Projeto | Categoria | Descrição |
+| :--- | :--- | :--- |
+| **[Schematica](https://github.com/floatingskies/schematica)** | Estudo | Ferramenta de apoio acadêmico voltada à organização de estudos. |
+| **[Trigono](https://github.com/floatingskies/trigono)** | Estudo | Utilitário educacional dedicado à trigonometria. |
+| **[Surf'n](https://github.com/floatingskies/surfn)** | Jogo | Jogo arcade de surfe desenvolvido como experimento criativo. |
+| **[Float Sandbox](https://github.com/floatingskies/Float-Sandbox)** | Jogo | Ambiente interativo do tipo sandbox criado em projetos anteriores. |
+| **[Oceanidatic](https://github.com/floatingskies/oceanidatic)** | Jogo | Jogo de aventura marítima do acervo pessoal. |
 
 ---
 
-<div align="center">
+### Contato
 
-### 📯 Em Outros Portos & Contato
+Para dúvidas, sugestões ou relatos de uso — especialmente em máquinas antigas —, utilize as **issues** do respectivo repositório.
 
 **Blog:** [floatingskies.github.io/float-on-trails](https://floatingskies.github.io/float-on-trails/)
-
-Respondo dúvidas e converso nas **issues** do repositório de cada projeto. Se você usa alguma dessas ferramentas em uma máquina antiga, me conta: é exatamente para isso que elas existem.
-
-*Bons ventos e mares calmos!*
-
-<br/>
-
-<!-- DOCK INFERIOR MAC OS X AQUA -->
-<table>
-  <tr>
-    <td align="center">
-      <code>
-        [ ⛵ Estaleiro ] &nbsp;|&nbsp;
-        [ <a href="https://floatingskies.github.io/float-on-trails/">🧭 Safari: Blog</a> ] &nbsp;|&nbsp;
-        [ <a href="https://github.com/floatingskies/mangoamp">>_ Terminal: Mangoamp</a> ] &nbsp;|&nbsp;
-        [ <a href="https://github.com/floatingskies?tab=repositories">🗺️ Repositórios</a> ]
-      </code>
-    </td>
-  </tr>
-</table>
-<sub><i>"Mar calmo nunca fez bom marinheiro." · Mac OS X Aqua Edition</i></sub>
-
-</div>
